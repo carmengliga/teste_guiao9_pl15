@@ -6,7 +6,7 @@ public class EUmaVerdade {
     public static void eUmaVerdade() {
         // Por defeito modoRapido = false (modo lento), pensado so para depurar. Para
         // correr a serio, chamar com modoRapido = true...
-        eUmaVerdade(false);
+        eUmaVerdade(true);
     }
 
     public static void eUmaVerdade(boolean modoRapido) {
